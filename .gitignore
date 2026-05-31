@@ -1,0 +1,26 @@
+# object files
+*.o
+*.a
+*.so
+
+# executables
+*.out
+*.exe
+
+# logs
+*.log
+
+# temporary
+*.tmp
+*.swp
+
+# build dirs
+build/
+bin/
+
+# vscode
+.vscode/
+
+# generated binaries
+client/myRPC-client
+server/myRPC-server
